@@ -39,8 +39,8 @@ Chrome and chromedriver versions disagree, rely on the CI result.
 
 ## Testing Doc
 
-The course Testing Doc (validation, verification, results and the Human Contribution Certificate) and the raw
-test evidence are in [`docs/testing/`](docs/testing/README.md).
+The Test Plan, the Test Report (results and the Human Contribution Certificate) and the raw test evidence are in
+[`docs/testing/`](docs/testing/README.md).
 
 ## GitHub workflow
 
